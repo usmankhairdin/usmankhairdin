@@ -22,6 +22,16 @@ Browse the full free collection: https://store.usmankhairdin.com/collections/fre
 
 ## Premium templates
 
-React source and static editions: 3D websites, dashboards, e-commerce, healthcare, real estate and more.
+React source and static editions. Each live demo has a Buy button at the top.
 
-👉 **https://store.usmankhairdin.com/templates/**
+| Template | What it is | Price | Live demo |
+|---|---|---|---|
+| Girova | React dashboard template: 10 industry dashboards, 79 pages, one shared component set | from $59 | [Demo](https://store.usmankhairdin.com/girova/?utm_source=github&utm_campaign=profile) |
+| Tessarel | React systems dashboards: 8 demos (cloud deploys, security, IT assets, network ops) | from $99 | [Demo](https://store.usmankhairdin.com/tessarel/?utm_source=github&utm_campaign=profile) |
+| Kestrane | Crypto exchange website and React dashboard with a three.js scene | from $99 | [Demo](https://store.usmankhairdin.com/kestrane/?utm_source=github&utm_campaign=profile) |
+| Meridian | SaaS landing page with an interactive Three.js Earth | from $69 | [Demo](https://store.usmankhairdin.com/meridian/?utm_source=github&utm_campaign=profile) |
+| Nexora | Animated SaaS landing page with a WebGL canvas | from $69 | [Demo](https://store.usmankhairdin.com/nexora/?utm_source=github&utm_campaign=profile) |
+| Pinewater | One-page home-builder site where scrolling builds the house | $149 | [Demo](https://store.usmankhairdin.com/pinewater/?utm_source=github&utm_campaign=profile) |
+| Vellost Finance | Finance operations app: invoicing, purchasing, reports, customer portal | from $29 | [Demo](https://store.usmankhairdin.com/vellost-finance/?utm_source=github&utm_campaign=profile) |
+
+All premium templates: **https://store.usmankhairdin.com/templates/**
