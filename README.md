@@ -42,3 +42,5 @@ All templates: **https://store.usmankhairdin.com/templates/**
 
 386 HTML, CSS and JavaScript components in 79 categories, 221 of them free to copy, each with a live preview:
 https://store.usmankhairdin.com/components/free/
+
+Every component has a live customiser: change colours, sizes and timing and copy the code with your values.
