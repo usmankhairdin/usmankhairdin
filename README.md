@@ -26,6 +26,7 @@ React source and static editions. Each row links to the template page (editions,
 
 | Template | What it is | Price | Template page |
 |---|---|---|---|
+| Firnwell | Mineral water brand website: one page with a scroll-driven 3D film rendered in Blender | from $149 | [Firnwell](https://store.usmankhairdin.com/templates/firnwell/?utm_source=github&utm_campaign=profile) |
 | Pendaro | React website template: eight complete business websites, 60 pages, each with its own 3D scene | from $419 | [Pendaro](https://store.usmankhairdin.com/templates/pendaro/?utm_source=github&utm_campaign=profile) |
 | Nacrine | AI agency website template, 21 pages, a WebGL team of dots that forms a 3D figure | from $149 | [Nacrine](https://store.usmankhairdin.com/templates/nacrine/?utm_source=github&utm_campaign=profile) |
 | Girova | React dashboard template: 10 industry dashboards, 79 pages, one shared component set | from $59 | [Girova](https://store.usmankhairdin.com/templates/girova/?utm_source=github&utm_campaign=profile) |
